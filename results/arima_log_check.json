@@ -1,0 +1,18 @@
+{
+ "GrossProduction": {
+  "order": [
+   0,
+   1,
+   0
+  ],
+  "MAPE": 25.22230151864122
+ },
+ "NetConsumption": {
+  "order": [
+   0,
+   1,
+   0
+  ],
+  "MAPE": 19.486516512152548
+ }
+}

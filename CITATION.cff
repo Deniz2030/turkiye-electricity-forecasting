@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the article in 'preferred-citation'."
+title: "Türkiye electricity production and consumption forecasting: data, code and trained models (1975–2035)"
+type: software
+license: MIT
+authors:
+  - family-names: "Guliyev"
+    given-names: "Seymur"
+    affiliation: "Aydın Adnan Menderes University, Department of Electrical and Electronics Engineering"
+  - family-names: "Deniz"
+    given-names: "Coskun"
+    affiliation: "Aydın Adnan Menderes University, Department of Electrical and Electronics Engineering"
+    orcid: "https://orcid.org/0000-0001-8383-3195"
+keywords:
+  - "electricity forecasting"
+  - "Türkiye"
+  - "neural network"
+  - "ARIMA"
+  - "ex-post evaluation"
+  - "energy planning"
+preferred-citation:
+  type: article
+  title: "Forecasting Türkiye’s electricity production and consumption to 2035 against the national energy plan"
+  authors:
+      - family-names: "Guliyev"
+        given-names: "Seymur"
+        affiliation: "Aydın Adnan Menderes University, Department of Electrical and Electronics Engineering"
+      - family-names: "Deniz"
+        given-names: "Coskun"
+        affiliation: "Aydın Adnan Menderes University, Department of Electrical and Electronics Engineering"
+        orcid: "https://orcid.org/0000-0001-8383-3195"
+  year: 2026
+  notes: "Manuscript under review; the full reference will be added on publication."
